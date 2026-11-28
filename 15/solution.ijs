@@ -156,400 +156,170 @@ NB. 14
 i14 =:'Vixen can fly 8 km/s for 8 seconds, but then must rest for 53 seconds.ZBlitzen can fly 13 km/s for 4 seconds, but then must rest for 49 seconds.ZRudolph can fly 20 km/s for 7 seconds, but then must rest for 132 seconds.ZCupid can fly 12 km/s for 4 seconds, but then must rest for 43 seconds.ZDonner can fly 9 km/s for 5 seconds, but then must rest for 38 seconds.ZDasher can fly 10 km/s for 4 seconds, but then must rest for 37 seconds.ZComet can fly 3 km/s for 37 seconds, but then must rest for 76 seconds.ZPrancer can fly 9 km/s for 12 seconds, but then must rest for 97 seconds.ZDancer can fly 37 km/s for 1 seconds, but then must rest for 36 seconds.Z'
 M =:0".3 8 16&{&.;:;._2 i14
 o =:<./+/"1({.*2503$1 0#~1 2&{)"1 M
-oo =:>./+/(= >./)"1+/\|:(2503$ 1 2&{ # {.,0:)"1 M
-oo =:>./+/"1(="1 >./)+/\"1({.*2503$1 0#~1 2&{)"1 M
+oo=:>./+/"1(="1 >./)+/\"1({.*2503$1 0#~1 2&{)"1 M
 echo 14;o;oo
 
 NB. 15
 i15 =:'Frosting: capacity 4, durability -2, flavor 0, texture 0, calories 5ZCandy: capacity 0, durability 5, flavor -1, texture 0, calories 8ZButterscotch: capacity -1, durability 0, flavor 5, texture 0, calories 6ZSugar: capacity 0, durability 0, flavor -2, texture 2, calories 1Z'
 M =:(0". ' '[`([:I.[:-.'-0123456789'e.~])}]);._2 i15
-o=:>./*/0>.}:|:M(+/ . *)~ (, 100- +/)"1 (#~ 100>: +/"1) (#:[:i.*/) 3$100
+o =:>./*/0>.}:|:M(+/ . *)~ (, 100- +/)"1 (#~ 100>: +/"1) (#:[:i.*/) 3$100
 oo=:>./*/0>.}:|:(#~ 500= {:"1)M(+/ . *)~(, 100- +/)"1(#~ 100>: +/"1)(#:[:i.*/)3$100
 echo 15;o;oo
 
-NB. NB. 16a
-NB. aunt =: 0 2 7 3 5 1 3 2 3 0
-NB. keys =: ('akitas';'cars';'cats';'children';'goldfish';'perfumes';'pomeranians';'samoyeds';'trees';'vizslas')
-NB. auntsbig =: {{ ({: y) ({. y)} 10 $ _ }}"2 ((keys i. {.) ,: ".@>@{:) @ ([: |: _2 ]\ 2 }. ]) @ ;: ;. _2 (#~ [: -. ':,' e.~ ]) read 'i16'
-NB. auntsmall =: {{ ({: y) ({. y)} 10 $ __ }}"2 ((keys i. {.) ,: ".@>@{:) @ ([: |: _2 ]\ 2 }. ]) @ ;: ;. _2 (#~ [: -. ':,' e.~ ]) read 'i16'
-NB. >: {. I. *./"1 (auntsmall <:"1 aunt) *. (auntsbig >:"1 aunt)
-NB. NB. 16b
-NB. >: I. (*./"1 auntsmall <:&(0 1 3 5 7 9&{)"1 aunt) *. (*./"1 auntsbig >:&(0 1 3 5 7 9&{)"1 aunt) *. (*./"1  auntsbig >&(2 8&{)"1 aunt) *. (*./"1 auntsmall <&(4 6&{)"1 aunt)
+NB. 16
+i16 =:'Sue 1: children: 1, cars: 8, vizslas: 7ZSue 2: akitas: 10, perfumes: 10, children: 5ZSue 3: cars: 5, pomeranians: 4, vizslas: 1ZSue 4: goldfish: 5, children: 8, perfumes: 3ZSue 5: vizslas: 2, akitas: 7, perfumes: 6ZSue 6: vizslas: 0, akitas: 1, perfumes: 2ZSue 7: perfumes: 8, cars: 4, goldfish: 10ZSue 8: perfumes: 7, children: 2, cats: 1ZSue 9: pomeranians: 3, goldfish: 10, trees: 10ZSue 10: akitas: 7, trees: 8, pomeranians: 4ZSue 11: goldfish: 1, perfumes: 4, cars: 6ZSue 12: samoyeds: 6, trees: 6, perfumes: 2ZSue 13: akitas: 10, pomeranians: 0, vizslas: 2ZSue 14: cars: 2, perfumes: 3, children: 4ZSue 15: goldfish: 2, children: 8, cars: 5ZSue 16: goldfish: 9, cars: 0, vizslas: 5ZSue 17: cats: 5, trees: 6, perfumes: 6ZSue 18: cars: 0, perfumes: 8, pomeranians: 7ZSue 19: trees: 2, goldfish: 5, perfumes: 4ZSue 20: akitas: 4, vizslas: 4, trees: 0ZSue 21: pomeranians: 7, trees: 0, goldfish: 10ZSue 22: cars: 4, vizslas: 0, perfumes: 3ZSue 23: vizslas: 8, trees: 1, akitas: 2ZSue 24: children: 7, trees: 0, akitas: 1ZSue 25: goldfish: 3, akitas: 2, trees: 2ZSue 26: pomeranians: 4, vizslas: 4, samoyeds: 2ZSue 27: cars: 0, trees: 8, akitas: 5ZSue 28: perfumes: 6, cats: 0, cars: 2ZSue 29: trees: 7, akitas: 1, vizslas: 1ZSue 30: perfumes: 9, cars: 9, trees: 10ZSue 31: pomeranians: 5, akitas: 9, samoyeds: 1ZSue 32: pomeranians: 10, vizslas: 5, goldfish: 5ZSue 33: vizslas: 2, akitas: 3, trees: 7ZSue 34: goldfish: 10, perfumes: 0, samoyeds: 7ZSue 35: akitas: 6, cats: 7, perfumes: 10ZSue 36: pomeranians: 8, vizslas: 7, akitas: 6ZSue 37: goldfish: 2, cars: 10, children: 7ZSue 38: goldfish: 2, perfumes: 3, cars: 7ZSue 39: trees: 9, vizslas: 10, cars: 5ZSue 40: goldfish: 1, pomeranians: 0, trees: 2ZSue 41: trees: 2, goldfish: 6, vizslas: 3ZSue 42: akitas: 1, cars: 3, vizslas: 3ZSue 43: akitas: 1, pomeranians: 1, vizslas: 3ZSue 44: goldfish: 7, akitas: 3, vizslas: 10ZSue 45: akitas: 8, samoyeds: 8, goldfish: 2ZSue 46: trees: 0, vizslas: 4, cars: 9ZSue 47: cars: 9, trees: 10, perfumes: 4ZSue 48: akitas: 0, vizslas: 5, perfumes: 4ZSue 49: goldfish: 9, trees: 1, cars: 4ZSue 50: goldfish: 2, perfumes: 5, cars: 2ZSue 51: samoyeds: 1, goldfish: 2, perfumes: 7ZSue 52: cars: 0, perfumes: 4, goldfish: 8ZSue 53: goldfish: 9, vizslas: 2, akitas: 9ZSue 54: trees: 1, goldfish: 9, children: 5ZSue 55: cars: 0, akitas: 5, trees: 4ZSue 56: trees: 4, samoyeds: 5, children: 9ZSue 57: children: 0, vizslas: 8, cars: 3ZSue 58: trees: 4, pomeranians: 5, akitas: 5ZSue 59: vizslas: 10, cats: 3, children: 2ZSue 60: cats: 6, vizslas: 2, cars: 2ZSue 61: akitas: 1, vizslas: 0, children: 4ZSue 62: akitas: 4, trees: 9, children: 10ZSue 63: pomeranians: 6, vizslas: 6, cars: 4ZSue 64: perfumes: 8, pomeranians: 1, children: 8ZSue 65: perfumes: 3, goldfish: 6, trees: 5ZSue 66: goldfish: 10, akitas: 8, vizslas: 4ZSue 67: vizslas: 10, samoyeds: 3, trees: 2ZSue 68: samoyeds: 4, cars: 7, perfumes: 3ZSue 69: perfumes: 2, goldfish: 0, trees: 2ZSue 70: trees: 8, vizslas: 7, akitas: 6ZSue 71: cars: 2, children: 7, perfumes: 3ZSue 72: cars: 1, akitas: 9, perfumes: 0ZSue 73: vizslas: 4, akitas: 7, cars: 5ZSue 74: samoyeds: 3, cars: 3, akitas: 2ZSue 75: trees: 2, cars: 1, vizslas: 7ZSue 76: samoyeds: 9, perfumes: 1, trees: 6ZSue 77: trees: 6, perfumes: 10, cars: 7ZSue 78: trees: 0, children: 8, vizslas: 5ZSue 79: vizslas: 0, trees: 0, samoyeds: 1ZSue 80: trees: 6, goldfish: 8, perfumes: 0ZSue 81: samoyeds: 8, pomeranians: 6, akitas: 5ZSue 82: vizslas: 6, perfumes: 9, akitas: 4ZSue 83: cats: 0, vizslas: 3, pomeranians: 10ZSue 84: cars: 4, perfumes: 6, samoyeds: 5ZSue 85: vizslas: 7, trees: 5, goldfish: 7ZSue 86: goldfish: 2, trees: 2, vizslas: 1ZSue 87: trees: 6, goldfish: 10, pomeranians: 4ZSue 88: vizslas: 1, akitas: 0, perfumes: 8ZSue 89: goldfish: 8, akitas: 3, vizslas: 7ZSue 90: vizslas: 9, akitas: 7, perfumes: 9ZSue 91: children: 7, cars: 7, trees: 9ZSue 92: vizslas: 10, akitas: 8, goldfish: 1ZSue 93: goldfish: 7, vizslas: 2, pomeranians: 0ZSue 94: cats: 2, samoyeds: 6, pomeranians: 3ZSue 95: samoyeds: 4, children: 4, pomeranians: 10ZSue 96: pomeranians: 9, cats: 1, goldfish: 3ZSue 97: trees: 1, akitas: 6, goldfish: 1ZSue 98: vizslas: 7, akitas: 2, perfumes: 7ZSue 99: pomeranians: 6, perfumes: 2, trees: 1ZSue 100: cars: 3, children: 9, trees: 10ZSue 101: children: 0, perfumes: 0, vizslas: 3ZSue 102: cars: 4, goldfish: 5, children: 2ZSue 103: pomeranians: 3, perfumes: 7, cats: 8ZSue 104: akitas: 0, perfumes: 5, vizslas: 5ZSue 105: akitas: 7, vizslas: 2, samoyeds: 8ZSue 106: goldfish: 7, perfumes: 0, cats: 8ZSue 107: cats: 6, pomeranians: 9, cars: 6ZSue 108: akitas: 3, vizslas: 10, cats: 5ZSue 109: akitas: 10, perfumes: 2, cars: 7ZSue 110: goldfish: 7, pomeranians: 1, trees: 1ZSue 111: akitas: 10, samoyeds: 6, vizslas: 6ZSue 112: cats: 6, akitas: 7, trees: 9ZSue 113: akitas: 1, trees: 9, vizslas: 8ZSue 114: vizslas: 2, cats: 1, cars: 4ZSue 115: akitas: 0, trees: 5, goldfish: 7ZSue 116: goldfish: 2, trees: 10, akitas: 2ZSue 117: cars: 4, goldfish: 10, perfumes: 5ZSue 118: cars: 5, perfumes: 6, trees: 0ZSue 119: perfumes: 5, vizslas: 1, cats: 0ZSue 120: perfumes: 8, akitas: 9, vizslas: 4ZSue 121: samoyeds: 2, vizslas: 7, perfumes: 6ZSue 122: children: 6, trees: 9, perfumes: 2ZSue 123: cars: 7, akitas: 0, pomeranians: 0ZSue 124: akitas: 7, cats: 8, vizslas: 5ZSue 125: goldfish: 3, trees: 1, cars: 4ZSue 126: cars: 4, perfumes: 3, akitas: 0ZSue 127: children: 10, vizslas: 5, akitas: 9ZSue 128: akitas: 3, samoyeds: 2, cats: 8ZSue 129: cats: 8, akitas: 1, vizslas: 8ZSue 130: trees: 4, cars: 6, perfumes: 6ZSue 131: akitas: 7, perfumes: 6, goldfish: 9ZSue 132: akitas: 6, vizslas: 7, trees: 1ZSue 133: akitas: 5, vizslas: 7, children: 9ZSue 134: cars: 8, goldfish: 4, pomeranians: 4ZSue 135: samoyeds: 1, pomeranians: 6, akitas: 4ZSue 136: perfumes: 10, goldfish: 1, cars: 3ZSue 137: cars: 3, samoyeds: 6, vizslas: 7ZSue 138: samoyeds: 10, akitas: 3, perfumes: 4ZSue 139: perfumes: 10, vizslas: 2, goldfish: 7ZSue 140: samoyeds: 7, cars: 1, trees: 2ZSue 141: children: 6, cats: 5, cars: 9ZSue 142: cats: 0, trees: 1, akitas: 10ZSue 143: samoyeds: 4, cars: 0, children: 7ZSue 144: trees: 0, cars: 4, perfumes: 8ZSue 145: goldfish: 7, cars: 5, trees: 1ZSue 146: perfumes: 7, cars: 7, goldfish: 0ZSue 147: trees: 2, goldfish: 7, vizslas: 5ZSue 148: samoyeds: 8, perfumes: 1, trees: 0ZSue 149: vizslas: 2, samoyeds: 5, trees: 0ZSue 150: akitas: 4, perfumes: 4, pomeranians: 2ZSue 151: trees: 2, cars: 0, goldfish: 10ZSue 152: goldfish: 7, vizslas: 0, trees: 0ZSue 153: children: 9, cats: 0, pomeranians: 10ZSue 154: cars: 6, goldfish: 10, akitas: 5ZSue 155: perfumes: 9, trees: 2, akitas: 3ZSue 156: pomeranians: 9, perfumes: 5, cars: 9ZSue 157: akitas: 0, trees: 2, cars: 7ZSue 158: goldfish: 10, trees: 8, akitas: 7ZSue 159: akitas: 5, trees: 10, cars: 10ZSue 160: akitas: 3, trees: 5, cars: 8ZSue 161: samoyeds: 2, cars: 7, perfumes: 4ZSue 162: cars: 6, vizslas: 10, pomeranians: 5ZSue 163: cars: 10, perfumes: 6, vizslas: 9ZSue 164: pomeranians: 7, cars: 4, vizslas: 2ZSue 165: goldfish: 9, vizslas: 3, trees: 1ZSue 166: goldfish: 1, samoyeds: 3, trees: 1ZSue 167: vizslas: 4, goldfish: 7, cats: 5ZSue 168: children: 1, cars: 5, samoyeds: 7ZSue 169: trees: 1, samoyeds: 3, goldfish: 6ZSue 170: goldfish: 2, cars: 3, perfumes: 9ZSue 171: cars: 4, goldfish: 0, trees: 6ZSue 172: cats: 8, perfumes: 6, trees: 1ZSue 173: akitas: 9, goldfish: 7, cars: 10ZSue 174: vizslas: 2, trees: 0, akitas: 1ZSue 175: perfumes: 3, vizslas: 8, akitas: 4ZSue 176: perfumes: 0, akitas: 6, goldfish: 3ZSue 177: perfumes: 6, children: 1, goldfish: 10ZSue 178: cars: 5, vizslas: 3, children: 10ZSue 179: perfumes: 3, trees: 8, cats: 9ZSue 180: perfumes: 8, vizslas: 4, trees: 7ZSue 181: perfumes: 7, vizslas: 9, samoyeds: 4ZSue 182: vizslas: 9, trees: 4, pomeranians: 4ZSue 183: trees: 9, cars: 3, goldfish: 5ZSue 184: perfumes: 2, cars: 4, vizslas: 3ZSue 185: children: 10, akitas: 10, cats: 9ZSue 186: cars: 5, samoyeds: 0, trees: 0ZSue 187: trees: 2, goldfish: 3, cars: 4ZSue 188: goldfish: 3, vizslas: 1, cats: 6ZSue 189: trees: 2, pomeranians: 10, cars: 7ZSue 190: perfumes: 10, akitas: 3, samoyeds: 0ZSue 191: cats: 5, vizslas: 6, akitas: 6ZSue 192: samoyeds: 5, trees: 1, perfumes: 8ZSue 193: pomeranians: 0, akitas: 9, cats: 0ZSue 194: trees: 1, goldfish: 0, perfumes: 10ZSue 195: perfumes: 2, akitas: 7, cars: 5ZSue 196: perfumes: 5, samoyeds: 8, cars: 1ZSue 197: vizslas: 2, pomeranians: 9, trees: 1ZSue 198: trees: 8, vizslas: 6, children: 8ZSue 199: pomeranians: 4, cars: 7, vizslas: 5ZSue 200: trees: 0, perfumes: 10, akitas: 10ZSue 201: cats: 9, akitas: 4, vizslas: 0ZSue 202: goldfish: 9, pomeranians: 9, cats: 6ZSue 203: cars: 5, perfumes: 5, trees: 2ZSue 204: pomeranians: 7, children: 2, akitas: 6ZSue 205: samoyeds: 7, pomeranians: 7, children: 6ZSue 206: trees: 1, cars: 1, pomeranians: 4ZSue 207: goldfish: 2, perfumes: 5, trees: 0ZSue 208: perfumes: 2, samoyeds: 4, trees: 1ZSue 209: cars: 8, perfumes: 6, goldfish: 9ZSue 210: perfumes: 4, cars: 8, samoyeds: 3ZSue 211: perfumes: 2, cars: 8, trees: 9ZSue 212: trees: 7, perfumes: 2, akitas: 5ZSue 213: children: 3, goldfish: 5, vizslas: 0ZSue 214: akitas: 6, goldfish: 0, children: 0ZSue 215: trees: 8, akitas: 3, goldfish: 1ZSue 216: goldfish: 6, perfumes: 8, akitas: 3ZSue 217: children: 7, trees: 2, vizslas: 6ZSue 218: goldfish: 8, samoyeds: 4, pomeranians: 6ZSue 219: goldfish: 8, samoyeds: 0, children: 9ZSue 220: perfumes: 1, cars: 8, vizslas: 6ZSue 221: perfumes: 9, cars: 10, children: 10ZSue 222: perfumes: 9, vizslas: 1, trees: 0ZSue 223: goldfish: 1, akitas: 2, vizslas: 8ZSue 224: samoyeds: 8, akitas: 7, vizslas: 4ZSue 225: goldfish: 1, cars: 4, perfumes: 10ZSue 226: goldfish: 9, trees: 4, perfumes: 5ZSue 227: vizslas: 5, trees: 4, goldfish: 7ZSue 228: cars: 1, cats: 10, perfumes: 4ZSue 229: vizslas: 8, cars: 10, akitas: 4ZSue 230: cats: 1, children: 8, vizslas: 3ZSue 231: perfumes: 7, cats: 6, samoyeds: 7ZSue 232: cars: 3, children: 9, perfumes: 7ZSue 233: vizslas: 1, samoyeds: 2, children: 2ZSue 234: trees: 1, samoyeds: 8, children: 2ZSue 235: trees: 6, akitas: 9, goldfish: 7ZSue 236: children: 10, trees: 0, samoyeds: 8ZSue 237: pomeranians: 4, trees: 1, goldfish: 2ZSue 238: vizslas: 4, akitas: 2, cars: 0ZSue 239: goldfish: 9, cars: 10, perfumes: 4ZSue 240: perfumes: 3, vizslas: 6, trees: 6ZSue 241: pomeranians: 6, akitas: 4, trees: 2ZSue 242: cars: 8, perfumes: 5, children: 7ZSue 243: trees: 4, perfumes: 7, cars: 3ZSue 244: perfumes: 6, akitas: 1, vizslas: 7ZSue 245: akitas: 3, perfumes: 9, samoyeds: 0ZSue 246: pomeranians: 3, vizslas: 9, samoyeds: 1ZSue 247: cars: 0, goldfish: 7, cats: 2ZSue 248: trees: 5, goldfish: 6, perfumes: 3ZSue 249: trees: 0, pomeranians: 7, perfumes: 9ZSue 250: cars: 9, trees: 1, goldfish: 10ZSue 251: perfumes: 3, cars: 8, trees: 7ZSue 252: cars: 5, akitas: 7, trees: 8ZSue 253: perfumes: 7, akitas: 3, trees: 8ZSue 254: goldfish: 8, samoyeds: 1, vizslas: 7ZSue 255: perfumes: 3, cars: 4, children: 6ZSue 256: perfumes: 9, trees: 8, children: 7ZSue 257: trees: 8, children: 6, cars: 4ZSue 258: vizslas: 1, trees: 10, goldfish: 9ZSue 259: vizslas: 5, trees: 6, goldfish: 9ZSue 260: trees: 0, goldfish: 6, cars: 7ZSue 261: cars: 1, perfumes: 4, goldfish: 9ZSue 262: cars: 7, goldfish: 9, cats: 9ZSue 263: cars: 0, children: 5, goldfish: 8ZSue 264: cars: 2, akitas: 8, trees: 0ZSue 265: perfumes: 9, children: 8, samoyeds: 7ZSue 266: cats: 1, children: 1, vizslas: 10ZSue 267: vizslas: 8, children: 2, trees: 6ZSue 268: akitas: 10, vizslas: 3, cats: 2ZSue 269: children: 4, goldfish: 1, cats: 6ZSue 270: vizslas: 5, cars: 9, akitas: 9ZSue 271: vizslas: 5, children: 4, akitas: 3ZSue 272: cars: 1, goldfish: 0, vizslas: 0ZSue 273: goldfish: 10, samoyeds: 1, akitas: 2ZSue 274: goldfish: 10, children: 2, pomeranians: 0ZSue 275: children: 0, vizslas: 1, samoyeds: 6ZSue 276: children: 1, vizslas: 3, samoyeds: 1ZSue 277: perfumes: 4, cats: 6, children: 10ZSue 278: pomeranians: 7, goldfish: 3, cars: 4ZSue 279: perfumes: 5, goldfish: 9, trees: 7ZSue 280: goldfish: 6, trees: 5, perfumes: 8ZSue 281: cars: 2, akitas: 1, vizslas: 7ZSue 282: vizslas: 4, akitas: 3, children: 8ZSue 283: pomeranians: 8, akitas: 9, vizslas: 4ZSue 284: samoyeds: 10, trees: 10, pomeranians: 2ZSue 285: akitas: 9, perfumes: 7, goldfish: 6ZSue 286: akitas: 2, vizslas: 7, goldfish: 10ZSue 287: pomeranians: 8, cars: 6, samoyeds: 5ZSue 288: pomeranians: 1, trees: 0, goldfish: 0ZSue 289: trees: 10, samoyeds: 1, children: 0ZSue 290: cats: 10, samoyeds: 6, trees: 0ZSue 291: vizslas: 9, trees: 6, goldfish: 5ZSue 292: cats: 4, perfumes: 8, cars: 3ZSue 293: goldfish: 10, perfumes: 10, cats: 0ZSue 294: cats: 7, trees: 6, akitas: 4ZSue 295: vizslas: 8, cars: 1, akitas: 6ZSue 296: vizslas: 5, akitas: 10, trees: 1ZSue 297: pomeranians: 8, samoyeds: 5, vizslas: 4ZSue 298: perfumes: 10, children: 5, vizslas: 2ZSue 299: cars: 10, akitas: 7, cats: 5ZSue 300: trees: 1, perfumes: 7, cars: 7ZSue 301: cars: 9, vizslas: 1, perfumes: 3ZSue 302: perfumes: 9, vizslas: 1, akitas: 5ZSue 303: akitas: 9, trees: 1, goldfish: 10ZSue 304: children: 10, vizslas: 6, pomeranians: 8ZSue 305: trees: 3, goldfish: 6, cats: 9ZSue 306: cars: 5, perfumes: 9, vizslas: 5ZSue 307: children: 0, goldfish: 7, trees: 2ZSue 308: trees: 9, samoyeds: 4, cars: 0ZSue 309: cats: 8, vizslas: 2, perfumes: 3ZSue 310: cars: 6, pomeranians: 6, vizslas: 6ZSue 311: vizslas: 6, akitas: 7, cats: 10ZSue 312: trees: 0, goldfish: 7, cars: 0ZSue 313: perfumes: 5, akitas: 5, cars: 2ZSue 314: akitas: 10, vizslas: 3, samoyeds: 8ZSue 315: cars: 3, perfumes: 1, goldfish: 8ZSue 316: pomeranians: 6, goldfish: 9, perfumes: 1ZSue 317: goldfish: 4, akitas: 6, cars: 2ZSue 318: perfumes: 8, vizslas: 8, akitas: 0ZSue 319: akitas: 10, cars: 5, vizslas: 6ZSue 320: vizslas: 4, akitas: 3, cats: 4ZSue 321: goldfish: 4, akitas: 8, cars: 8ZSue 322: pomeranians: 5, vizslas: 7, cats: 1ZSue 323: perfumes: 1, trees: 6, goldfish: 0ZSue 324: goldfish: 6, trees: 10, cars: 10ZSue 325: akitas: 2, samoyeds: 6, trees: 9ZSue 326: vizslas: 4, akitas: 7, cars: 9ZSue 327: children: 3, perfumes: 4, cars: 1ZSue 328: akitas: 9, perfumes: 6, cars: 10ZSue 329: perfumes: 2, goldfish: 0, trees: 1ZSue 330: vizslas: 10, pomeranians: 7, goldfish: 6ZSue 331: trees: 3, vizslas: 8, cars: 3ZSue 332: akitas: 2, cats: 1, goldfish: 8ZSue 333: cars: 6, trees: 2, vizslas: 0ZSue 334: samoyeds: 7, cars: 7, trees: 3ZSue 335: cats: 7, children: 1, perfumes: 8ZSue 336: akitas: 5, goldfish: 10, vizslas: 5ZSue 337: cats: 3, vizslas: 0, akitas: 10ZSue 338: perfumes: 8, cars: 1, trees: 8ZSue 339: cars: 4, samoyeds: 8, children: 2ZSue 340: goldfish: 9, pomeranians: 1, samoyeds: 1ZSue 341: akitas: 3, trees: 0, goldfish: 2ZSue 342: perfumes: 4, vizslas: 8, pomeranians: 9ZSue 343: akitas: 4, cars: 5, goldfish: 4ZSue 344: samoyeds: 5, cats: 4, trees: 0ZSue 345: samoyeds: 4, cars: 8, akitas: 2ZSue 346: akitas: 3, vizslas: 10, perfumes: 10ZSue 347: goldfish: 10, akitas: 4, cars: 1ZSue 348: perfumes: 10, cats: 4, vizslas: 5ZSue 349: akitas: 2, vizslas: 4, cars: 7ZSue 350: akitas: 5, vizslas: 5, cars: 6ZSue 351: vizslas: 8, perfumes: 6, cars: 3ZSue 352: cars: 10, vizslas: 0, goldfish: 10ZSue 353: cars: 10, perfumes: 5, children: 7ZSue 354: vizslas: 6, akitas: 3, samoyeds: 9ZSue 355: akitas: 2, perfumes: 7, cars: 10ZSue 356: cars: 10, perfumes: 7, children: 6ZSue 357: akitas: 4, cars: 8, trees: 1ZSue 358: trees: 2, cars: 1, goldfish: 2ZSue 359: vizslas: 5, cars: 9, trees: 4ZSue 360: perfumes: 4, akitas: 3, cars: 3ZSue 361: children: 3, akitas: 2, cats: 5ZSue 362: cars: 8, cats: 4, akitas: 10ZSue 363: cats: 2, trees: 1, vizslas: 4ZSue 364: vizslas: 2, pomeranians: 5, samoyeds: 9ZSue 365: samoyeds: 2, akitas: 7, goldfish: 9ZSue 366: goldfish: 8, trees: 7, cats: 2ZSue 367: perfumes: 2, vizslas: 6, trees: 5ZSue 368: cars: 5, samoyeds: 0, perfumes: 6ZSue 369: samoyeds: 10, trees: 10, vizslas: 1ZSue 370: trees: 2, vizslas: 3, cars: 4ZSue 371: akitas: 6, pomeranians: 2, cats: 4ZSue 372: trees: 2, perfumes: 3, goldfish: 9ZSue 373: vizslas: 5, children: 0, pomeranians: 6ZSue 374: trees: 1, vizslas: 8, perfumes: 10ZSue 375: cars: 0, akitas: 6, children: 0ZSue 376: akitas: 1, vizslas: 0, trees: 0ZSue 377: samoyeds: 10, cats: 5, pomeranians: 0ZSue 378: goldfish: 3, pomeranians: 7, cats: 7ZSue 379: perfumes: 0, cats: 0, trees: 8ZSue 380: perfumes: 4, samoyeds: 1, akitas: 7ZSue 381: akitas: 4, pomeranians: 2, children: 4ZSue 382: vizslas: 9, akitas: 4, trees: 10ZSue 383: trees: 1, vizslas: 10, akitas: 6ZSue 384: trees: 3, akitas: 8, goldfish: 3ZSue 385: goldfish: 6, perfumes: 2, children: 9ZSue 386: children: 10, akitas: 7, goldfish: 7ZSue 387: goldfish: 3, vizslas: 10, perfumes: 5ZSue 388: children: 4, trees: 0, cars: 2ZSue 389: trees: 0, cats: 3, goldfish: 10ZSue 390: samoyeds: 9, pomeranians: 0, cats: 6ZSue 391: samoyeds: 10, trees: 3, akitas: 4ZSue 392: akitas: 9, goldfish: 10, perfumes: 7ZSue 393: goldfish: 6, cars: 2, akitas: 9ZSue 394: trees: 4, goldfish: 9, vizslas: 7ZSue 395: vizslas: 4, samoyeds: 1, goldfish: 6ZSue 396: vizslas: 5, cats: 0, samoyeds: 1ZSue 397: goldfish: 7, cats: 0, trees: 7ZSue 398: cars: 10, akitas: 1, vizslas: 7ZSue 399: samoyeds: 10, cats: 6, goldfish: 6ZSue 400: cats: 6, samoyeds: 0, trees: 2ZSue 401: trees: 1, children: 4, goldfish: 2ZSue 402: cats: 8, vizslas: 4, children: 3ZSue 403: cars: 9, perfumes: 8, pomeranians: 2ZSue 404: goldfish: 8, trees: 2, cars: 5ZSue 405: perfumes: 1, pomeranians: 5, vizslas: 5ZSue 406: perfumes: 6, trees: 2, pomeranians: 6ZSue 407: trees: 0, goldfish: 6, cars: 6ZSue 408: trees: 0, samoyeds: 7, goldfish: 9ZSue 409: samoyeds: 10, goldfish: 6, pomeranians: 0ZSue 410: perfumes: 5, vizslas: 6, trees: 0ZSue 411: goldfish: 2, trees: 2, pomeranians: 0ZSue 412: pomeranians: 4, perfumes: 8, cats: 8ZSue 413: vizslas: 4, cars: 5, akitas: 1ZSue 414: perfumes: 2, trees: 8, goldfish: 7ZSue 415: akitas: 3, trees: 1, perfumes: 3ZSue 416: cars: 7, trees: 1, perfumes: 8ZSue 417: cars: 5, goldfish: 5, trees: 1ZSue 418: cars: 9, goldfish: 4, samoyeds: 2ZSue 419: pomeranians: 8, akitas: 1, goldfish: 6ZSue 420: cars: 0, cats: 0, children: 8ZSue 421: akitas: 10, goldfish: 1, vizslas: 8ZSue 422: children: 8, vizslas: 6, samoyeds: 10ZSue 423: samoyeds: 3, goldfish: 10, vizslas: 8ZSue 424: cars: 3, children: 7, goldfish: 4ZSue 425: cars: 9, perfumes: 9, goldfish: 8ZSue 426: akitas: 5, trees: 10, vizslas: 10ZSue 427: vizslas: 10, cars: 3, akitas: 7ZSue 428: cats: 6, perfumes: 5, goldfish: 10ZSue 429: goldfish: 7, trees: 5, vizslas: 10ZSue 430: perfumes: 3, trees: 7, cars: 3ZSue 431: cars: 2, vizslas: 1, akitas: 6ZSue 432: pomeranians: 8, perfumes: 5, cars: 3ZSue 433: children: 8, cars: 0, perfumes: 7ZSue 434: samoyeds: 0, vizslas: 9, akitas: 10ZSue 435: akitas: 3, vizslas: 8, cats: 4ZSue 436: goldfish: 5, trees: 8, samoyeds: 8ZSue 437: cars: 10, samoyeds: 9, goldfish: 7ZSue 438: samoyeds: 5, akitas: 7, perfumes: 9ZSue 439: goldfish: 10, perfumes: 5, cars: 0ZSue 440: pomeranians: 1, samoyeds: 9, children: 4ZSue 441: vizslas: 4, perfumes: 2, cats: 5ZSue 442: trees: 0, pomeranians: 3, cars: 7ZSue 443: akitas: 0, cars: 2, vizslas: 10ZSue 444: children: 1, akitas: 9, trees: 0ZSue 445: cars: 5, perfumes: 7, goldfish: 9ZSue 446: akitas: 0, perfumes: 1, vizslas: 2ZSue 447: vizslas: 7, perfumes: 0, cars: 5ZSue 448: vizslas: 6, goldfish: 10, trees: 0ZSue 449: cars: 7, vizslas: 7, trees: 3ZSue 450: pomeranians: 4, akitas: 4, vizslas: 8ZSue 451: cats: 4, perfumes: 8, children: 3ZSue 452: samoyeds: 8, akitas: 9, cars: 1ZSue 453: cars: 8, akitas: 5, vizslas: 2ZSue 454: vizslas: 9, perfumes: 4, akitas: 4ZSue 455: akitas: 3, goldfish: 2, vizslas: 6ZSue 456: cars: 4, perfumes: 5, goldfish: 10ZSue 457: trees: 9, pomeranians: 4, goldfish: 10ZSue 458: pomeranians: 1, perfumes: 9, children: 6ZSue 459: samoyeds: 0, goldfish: 8, vizslas: 6ZSue 460: cars: 10, goldfish: 8, samoyeds: 8ZSue 461: akitas: 8, goldfish: 9, vizslas: 2ZSue 462: cars: 1, vizslas: 2, akitas: 8ZSue 463: goldfish: 2, akitas: 4, samoyeds: 10ZSue 464: children: 5, perfumes: 5, cars: 5ZSue 465: perfumes: 9, trees: 0, samoyeds: 6ZSue 466: akitas: 5, goldfish: 3, cats: 6ZSue 467: perfumes: 3, goldfish: 0, trees: 4ZSue 468: goldfish: 2, children: 4, trees: 1ZSue 469: cars: 0, perfumes: 8, children: 7ZSue 470: vizslas: 8, cats: 5, samoyeds: 9ZSue 471: pomeranians: 7, trees: 2, goldfish: 3ZSue 472: goldfish: 8, akitas: 4, perfumes: 5ZSue 473: perfumes: 2, pomeranians: 3, cars: 8ZSue 474: samoyeds: 0, akitas: 7, pomeranians: 6ZSue 475: vizslas: 7, perfumes: 1, trees: 6ZSue 476: vizslas: 3, samoyeds: 1, perfumes: 10ZSue 477: cars: 6, perfumes: 5, vizslas: 2ZSue 478: pomeranians: 1, goldfish: 3, akitas: 7ZSue 479: goldfish: 10, trees: 0, cars: 3ZSue 480: cats: 3, akitas: 5, vizslas: 8ZSue 481: pomeranians: 5, vizslas: 2, trees: 3ZSue 482: cars: 8, samoyeds: 10, goldfish: 10ZSue 483: pomeranians: 3, vizslas: 6, goldfish: 5ZSue 484: perfumes: 7, vizslas: 4, akitas: 7ZSue 485: goldfish: 1, trees: 0, perfumes: 10ZSue 486: goldfish: 6, perfumes: 0, akitas: 10ZSue 487: cats: 2, akitas: 10, trees: 1ZSue 488: akitas: 1, goldfish: 3, cars: 7ZSue 489: goldfish: 3, akitas: 6, vizslas: 6ZSue 490: goldfish: 8, perfumes: 2, akitas: 2ZSue 491: trees: 4, vizslas: 8, perfumes: 6ZSue 492: cars: 9, perfumes: 3, cats: 0ZSue 493: trees: 3, vizslas: 6, goldfish: 7ZSue 494: trees: 8, samoyeds: 1, perfumes: 5ZSue 495: children: 9, akitas: 8, vizslas: 4ZSue 496: vizslas: 2, pomeranians: 1, perfumes: 7ZSue 497: trees: 2, akitas: 4, vizslas: 6ZSue 498: akitas: 8, pomeranians: 7, trees: 0ZSue 499: perfumes: 6, goldfish: 3, vizslas: 7ZSue 500: cars: 1, perfumes: 6, vizslas: 1Z'
+A =:{{|: /:~ _2]\ ;: (#~[:-.e.&',:')y}}
+G =:A'children: 3, cats: 7, samoyeds: 2, pomeranians: 3, akitas: 0, vizslas: 0, goldfish: 5, trees: 3, cars: 2, perfumes: 1'
+N =:0".>{:G
+M =:{{(0".>{:y) (({. G)i.{.y)} (#{.G)$_1}}@A@:((2}.])&.;:);._2 i16
+o=:>:{.I. N ([:*/ = +. _1=])"1 M
+gt =:({.G)e.'cats';'trees'
+lt =:({.G)e.'goldfish';'pomeranians'
+eq =:-.gt+.lt
+oo=:>:{.I. N ([:*/ (_1=])+.(eq* =)+.(gt* <)+.(lt* >))"1 M
+echo 16;o;oo
 
-
-NB. clue =: ([ ^: (__ e. ]) __ & ".) &. > @ ;: ;. _2 ] 0 : 0
-NB. children: 3
-NB. cats: 7
-NB. samoyeds: 2
-NB. pomeranians: 3
-NB. akitas: 0
-NB. vizslas: 0
-NB. goldfish: 5
-NB. trees: 3
-NB. cars: 2
-NB. perfumes: 1
-NB. )
-NB. names =: {."1 clue
-NB. db =: <@:(2&}.)@(([^:(__ e. ]) __&".)&.>@;:);._2 ',' -.~ (#~ [: -. (LF,LF)&E.) read 'i16'
-NB. dbflat =: (names (1&{::"1@])`(i. {."1)`(_"0@[)} _2&(]\))@> db
-NB. >: I. dbflat *./@((_ ~: [) # =)"1 clueval
-NB. NB. 17a
-NB. +/ 150 = +/"1 (#~ #:@i.@(2 ^ #)) nums read 'i17'
-NB. NB. 17b
-NB. +/ (= <./) +/"1 ] 0 ~: (#~ 150 = +/"1) (#~ #:@i.@(2 ^ #)) nums read 'i17'
-NB. NB. 18a
-NB. +/ +/ {{(4&{ ((-.@[ * 3 = ]) + [ * 2 3 e.~ ]) 0 1 2 3 5 6 7 8 +/@:{ ])"1 ] 3 3 , ;. _3 ] 102 102 {. _101 _101 {. y}}^:100 '#' = ] ;. _2 read 'i18'
-NB. NB. 18b
-NB. +/ +/ {{1 (<0 0 , 0 99 , 99 0 ,: 99 99)} (4&{ ((-.@[ * 3 = ]) + [ * 2 3 e.~ ]) 0 1 2 3 5 6 7 8 +/@:{ ])"1 ] 3 3 , ;. _3 ] 102 102 {. _101 _101 {. y}}^:100 ] 1 (<0 0 , 0 99 , 99 0 ,: 99 99)} '#' = ] ;. _2 read 'i18'
-NB. NB. 19a
-NB. rules =: _2 }. ' => '&(taketo ; takeafter) ;. _2 read 'i19'
-NB. mol =: > {: < ;. _2 read 'i19'
-NB. replace =: {{ <@;"1 ({: x) {{ ({. y) , x , ({: y) }}"1 (|: (,: (# 0 {:: x)&+) I. (0 {:: x) E. y) {{ (({. x) {. y) ; ({: x) }. y }}"1 y }}
-NB. # ~. ; rules <@replace"1 mol
-NB. 19b
-NB. 1 3 18 105 607 3566 21287 129071 793306 4933735
-NB. rul =: ' => '&(takeafter ; taketo) ;. _2 ] 0 : 0
-NB. e => H
-NB. e => O
-NB. H => HO
-NB. H => OH
-NB. O => HH
-NB. )
-NB. start =: ,: < 'HOHOHO'
-NB. rul =: _2 }. ' => '&(takeafter ; taketo) ;. _2 read 'i19'
-NB. gen =: ~. @: (; @ ({{ < <@({.&(> y) , (>{:x) , (>y) }.~ (#>{.x) + ])"0 I. (> {. x) E. > y}}"1 0/))
-NB. mol =: ,: {: < ;. _2 read 'i19'
-NB. {{
-NB.     i =: 0
-NB.     while. -. (< ,: 'e') e. mol do. 
-NB.         i =: i + 1
-NB.         mol =: rul gen mol 
-NB.     end.
-NB. }} ''
-
-NB. day 20 
-NB. (3 : ('a=:750000';'while. 33100000>+/10*>:I.0=(>:i.a)|a do.';'echo a';'a=:>:a';'end.';'_'))''
-NB. (3 : ('a=:750000';'while. 33100000>+/11*>:I.(a <: 50 * >:i. a)*. 0=(>:i. a)|a do.';'echo a';'a=:>:a';'end.';'_'))''
-NB. day 21
-NB. fn=:{{
-NB.     win=:(3 :('''d1 a1 h1 d2 a2 h2''=:y';'(>.h2%1>.d1-a2)<:(>.h1%1>.d2-a1)'))
-NB.     weap=:_3]\ 8 4 0 10 5 0 25 6 0 40 7 0 74 8 0
-NB.     armor=:_3]\ 0 0 0 13 0 1 31 0 2 53 0 3 75 0 4 102 0 5
-NB.     rings=:_3]\ 0 0 0 25 1 0 50 2 0 100 3 0 20 0 1 40 0 2 80 0 3
-NB.     costs =: 0$0
-NB.     'd1 a1 h1'=:0 0 100
-NB.     for_choice. 5 6 7 7 #: i. 5*6*7*7 do.
-NB.         'i j k l'=:choice
-NB.         if. (k=l)*.(k>0) do. continue. end. 
-NB.         echo i,j,k,l
-NB.         sum =: (i{weap)+(j{armor)+(k{rings)+(l{rings)
-NB.         if. win (1 2{sum),100 8 2 109 do. costs =: costs , 0 { sum end.
-NB.     end.
-NB.     <./ costs
-NB. }}
-
-NB. fn=:{{
-NB.     win=:(3 :('''d1 a1 h1 d2 a2 h2''=:y';'(>.h2%1>.d1-a2)<:(>.h1%1>.d2-a1)'))
-NB.     weap=:_3]\ 8 4 0 10 5 0 25 6 0 40 7 0 74 8 0
-NB.     armor=:_3]\ 0 0 0 13 0 1 31 0 2 53 0 3 75 0 4 102 0 5
-NB.     rings=:_3]\ 0 0 0 25 1 0 50 2 0 100 3 0 20 0 1 40 0 2 80 0 3
-NB.     costs =: 0$0
-NB.     'd1 a1 h1'=:0 0 100
-NB.     for_choice. 5 6 7 7 #: i. 5*6*7*7 do.
-NB.         'i j k l'=:choice
-NB.         if. (k=l)*.(k>0) do. continue. end. 
-NB.         echo i,j,k,l
-NB.         sum =: (i{weap)+(j{armor)+(k{rings)+(l{rings)
-NB.         if. -. win (1 2{sum),100 8 2 109 do. costs =: costs , 0 { sum end.
-NB.     end.
-NB.     >./ costs
-NB. }}
-
-
-NB. input=:0 : 0
-NB. jio a, +22
-NB. inc a
-NB. tpl a
-NB. tpl a
-NB. tpl a
-NB. inc a
-NB. tpl a
-NB. inc a
-NB. tpl a
-NB. inc a
-NB. inc a
-NB. tpl a
-NB. inc a
-NB. inc a
-NB. tpl a
-NB. inc a
-NB. inc a
-NB. tpl a
-NB. inc a
-NB. inc a
-NB. tpl a
-NB. jmp +19
-NB. tpl a
-NB. tpl a
-NB. tpl a
-NB. tpl a
-NB. inc a
-NB. inc a
-NB. tpl a
-NB. inc a
-NB. tpl a
-NB. inc a
-NB. inc a
-NB. tpl a
-NB. inc a
-NB. inc a
-NB. tpl a
-NB. inc a
-NB. tpl a
-NB. tpl a
-NB. jio a, +8
-NB. inc b
-NB. jie a, +4
-NB. tpl a
-NB. inc a
-NB. jmp +2
-NB. hlf a
-NB. jmp -7
-NB. )
-
-NB. ops =: ;: 'hlf tpl inc jmp jie jio'
-
-NB. NB. opcode register offset
-NB. parse =: {{
-NB.   w=.;:('_'(I.y='-')}y)-.',+'
-NB.   (ops i.{.w),('ab'i.{.>1{w),(0".>{:w)
-NB. }}
-NB. prog =: parse ;._2 input
-
-NB. run =: {{
-NB.   r  =. y , 0
-NB.   pc =. 0
-NB.   while. pc < # prog do.
-NB.     'op reg off' =. pc { prog
-NB.     vv =. reg { r
-NB.     select. op
-NB.       case. 0 do. r =. (<. -: vv) reg} r
-NB.       case. 1 do. r =. (3 * vv)   reg} r
-NB.       case. 2 do. r =. (>: vv)    reg} r
-NB.     end.
-NB.     jump =. (op=3) +. ((op=4) *. 0 = 2|vv) +. (op=5) *. vv=1
-NB.     pc =. pc + jump { 1 , off
-NB.   end.
-NB.   1 { r
-NB. }}
-
-NB. run 0 0
-
-NB. input =: 0 : 0
-NB. 1
-NB. 3
-NB. 5
-NB. 11
-NB. 13
 NB. 17
+i17=:'11Z30Z47Z31Z32Z36Z3Z1Z5Z3Z32Z36Z15Z11Z46Z26Z28Z1Z19Z3Z'
+N =:".;._2 i17
+o=:+/150=+/"1 N#~#:i.2^20
+oo=:<./(+/"1 #~ 150= [:+/"1 N#~ ])#:i.2^20
+echo 17;o;oo
+
+NB. 18
+i18=:'###.##..##.#..#.##...#..#.####..#.##.##.##..###...#....#...###..#..###..###.#.#.#..#.##..#...##.#..#Z.#...##.#####..##.......#..####.###.##.#..###.###.....#.#.####.##.###..##...###....#.##.....#.#.#.##Z.....#.#.....#..###..####..#.....##.#..###.####.#.######..##......#####.#.##.#########.###..#.##.#.#Z...###......#.#..###..#.#.....#.##..#.##..###...#.##.#..#..#.##.#..##......##.##.##.######...#....##Z.###.....#...#.#...####.#.###..#..####.#..#.##..####...##.#...#..###...###...####..##....####.##..#.Z..#....#...#.......#..###.###....#.##..#.....###.#.##.#....#.#....##.##..#.##.#..###.###.##.##..##.#Z##..#####.#.#....#.#...#.#.####..#....#..#....#.#..#.#####...#..##.#.....#.##..##.####......#.#.##..Z.#..##..#.#.###..##..##...#....##...#..#.#..##.##..###.####.....#.####.#.....##.#.##...#..####..#...Z#.#####.......#####...#...####.#.#.#....#.###.#.##.#####..#.###.#..##.##.#.##....#.##..#....####.#.#Z#.##...#####....##.#.#.....##......##.##...#.##.##...##...###.###.##.#.####.####.##..#.##.#.#.####..Z#.##.##....###.###.#..#..##.##.#..#.#..##..#.#...#.##........###..#...##.#.#.##.......##.....#...###Z###..#.#..##.##.#.#.#...#..#...##.##.#.########.......#.#...#....########..#.#.###..#.#..#.##..#####Z####.#.#...#.##.##..#.#...#....#..###..#.#.#.####.#.##.##.#..##..##..#..#####.####.##..########..##.Z.#.#...#..##.#..#..###.#..####.......##.#.#.#.##.#####..#..##...#.##...#..#....#..#..###..####.#....Z..#.#...#....##...#####..#..#...###.###.....#.###.#....#.#..##...#.##.##.####.#.#.#..#.##.#....#.#..Z#....###.####.##..#.#.###..###.##.##..#.#...###..#.##.#####.##.#######..#.#...##.#..........####.###Z#.#####.#......#.#......#.....##...##.#.#########.#......##..##..##.#..##.##..#....##...###...#.#...Z#..#..##..###.#.#.#.#.....###.#.####.##.##....#.#..##....#.#..#.####..###.##...#######.#####.##.#.#.Z..###.#........##.#...###..#.##..#.#....##.#......#..#.##..#.#..#.#..#.####.#####..###.##..#.##.#...Z##.###....#..##...#..#.#......##..#...#..#.####..#.##...##.####.#...#..###...#.#.#....###.##..#.#...Z..##.##.#.##..##.#..#.###...##..##..#....##..##...####.#..####.###...#.....#..#.##..##..###..#.#...#Z#.#....#.....#...##.#...####..#..##..##.####..##..##...####...#....##.#.#######..##.#......######.#.Z#.#...###.######.######..##..##....#.#......#......#.#.##.#.##.#.#.#...#...#....#.#.#.#..#.##..#...#Z####.###.#.#.##..#.##.#...#.##...#.##.##...#.....#.#..#.####.##..######.#..#.#..##....#.#.#..#.#.#.#Z..##......#.#...#.##.##..##..##..#..##..#########.#..###..###.##...#..##.#..#.#.#.######..#....#.#..Z..##.##.#...###.#...##..######.##.#..####..#..#.#.##.####.##.##.#...##....#...###.##.####..#....#.#.Z####...###..#.#.##.#.#....###..##.#.#..########..#...#.#...#.##....##.##...#.....#.#.....#.....#....Z.#.###############....#.##..###..#.####.#.##.##..#..#.#...###...##..##.##.#.....##...###.###.....#..Z.###..#..##.##..####.#.###.##.##..#..##....#.#......#......##.#...#.#...#..##.#.#...#...#.##..#.##..Z###.#.#.########.#.#..####.#..##.#.##.##.###.##..######...#..##.##.#..#.#...#.##..#####.....#.#.#..#Z.##.##..#.#...#####.#.#.###...##...####...#......#...#..####..#.##..........#..#.#..###....######.##Z..#####...#.#.#.#..#.##..#...#.#..#.##...##..##.##.#.##.#..#.#...#.......##.#...###.....#...#.#.#.##Z##.##.#..######.##...#.....#.###.#..##.#.#.#..####.#....##.#....####...##....#.#.##.#..###.##.##..##Z.###.##.#..#.###.####..#.##..####.#.#.##..###.#######.###.###...####........##....###.#...#.#.####.#Z........#..#.#..##..########..........#.##.#..##.#...#.....####....##..#..#.#####.###...#...#.##.###Z.....#..##.####...##.#####..######.##.#.###.####.##.##.#..##.##.######.##......#..#.####..##....#.##Z##...####....#.##.##.###....#.#...#.####..##.#.##.#.#...####.#.#.#.#...##.###...##...###...######.##Z.#....#.#.####...#.##.....##...###.#.#.##...##.#####....#.######.#.#....##..##...##....##.#.##.#.#.#Z.###..###.#.......#.#######..#.#.#.######....#.#####.#.....#.#########...#....##...##.####.#..#.....Z##.#..##..##.....#..##...#..##.##.#..#.#####.##.##.#.##.##...##.######.####..#.##..#####.##...##..#.Z#.###...##.#.#.#.##....#.#.##.##..#....#...#.#.........#..#..####..####.####..#.##.##.#....####..##.Z.#..######..#####.####.##.#.....#.#.#####..##..###.#.#.#..#.#...#.#######..##....##.##...#######..#.Z#...#....#.#.##..#####..#########..#.....#...##.#.#.###...#####..##...##...####.......#######.#..###Z.#......#...##.###..#....#...#.#.....#.#...##.#.#..#..###.##.###.#.##..##...#.##......#.###..#.#..##Z.#....####...###..#.....##..#...#.#.###.#.#.##...#.##.##.#.#.#..####..###.#.#.#.##.#.#...#..#...####Z......##.##.#...#####.##..#.###..#.#####..##.#..##.###......#...#...#..#......###.######...#.#.##..#Z###..#...#.##..###.#....##...#..#####.#.#..#.###...#####.#....##..####.#.##...#.#...##..#.#.#.#..#.#Z...##.#.##.##..#.#.#.###.#.#...#.....###.###.##...#.###.##...##..#..###.#..##.##..###.#....###..##..Z.##.#..###..###.##.##...#..#####...#.....#####.##..####...#.##.#.#..##.#.#.#....###.....#....##.....Z######.#..#.#..#....#.###...####.####.#.........#..##.#..##..##.....#..#.##.##...#...#####.#.##..#.#Z.##.###...####....#.####...#####..#..#...#..#.....###.#..#.###..#.###.#.......##.####..#.##.#...##..Z........#.#.##.#.....#####.###......##..#.##.#..#...####.#...#..###.#.#...##..#.#...#.####...#.#.###Z.#..#.##..##...######.###.##.#.#...#.#.#.#.##..##..##.#.##..#....#.##...#.##.##...##....##.###.##.#.Z##...#...#...###.#.#...#...#..###......##.#.#....##..##.#..##.#.######...#..##.#.##.#.#....#.##.##..Z...#..###.#....#...#.##..##.#.##.#..###.##..#.##..####.#########....#.....##.#.##.##..##.##.######.#Z#.##.#..##.......###...#.###....###.#..####..##.#####.##.###....##....#.###...####..#.#.#.##.....###Z.......#...#...##.#...##.#.#..#.##..##.#....###...##.#####...#.........#.......###.##.#.#.###....##.Z###.#.##.##.....#.#..#.#..####.####..#..###..........####.#.##...#######.###..#####..#.....#..###..#Z#...##.##..####.##.###.#.#######..###.#..#######..#.##.####...#..#.##.####..####.#.#.......####.#...Z...#.##..#..#..##........#.#..#..#.#....#.###.#.###..#.......###..#.....#....#..##.#...#.###...##.#.Z###.##..#.##.#.#####..#.##.####....#####..###.#.#..#...#...###.#.##..#.#.#.....#.####.#.#.#.#.#.#...Z..##..##..#..##.##.#...#..#....####....#...#..####..#.....######.###.####.#....##....##.#.#.###....#Z.#.#.#.##..####..#.....#.####.#....#.....#....#.##..#.#..#.#...#.#.#.#..#..#..##.#....####.......#..Z..##.##..###......#...#..##...#.###.####.#...#.####..#.#.#.....#.#...####...#.########.##.#.#.#..###Z#....#.##.....##.###.##.###..#.####.....####.##...#..##.###...###..###.#....####.#..#..#..#.#..##.#.Z.#.#.##....#.##......#.#..###.#....###....#......#.#.##.##.#########..##..#...#.####..#...####..#..#Z.#.#.......##.#.##.#...#...#.##.#..#.#.#.##....#..###.###.##.#.#...##.#..#..##....#..###.#...#.#.##.Z#.##.#....####...#..##..#.#.#.#.##.#...#####.#...#..#..#.####.####.#.#....#......##..##..###...#..##Z..##.###..##.####..#..#..##...###.#.#.#######.####...####......##.##..#...#.##...##....#..#..#.....#Z....#..#..#.#.####.#...##..#....####.#..####...#.#...###...#..#..##...#....##...#.....#.#..#.#.#...#Z...#.#.#.##..##.###..#.######....####.###...##...###.#...##.####..#.#..#.#..#.##.....#.#.#..##......Z.#.##.##.....##.#..###.###.##....#...###.#......#...##.###.#.##.##...###...###...#.######..#......#.Z###..#...#......#..##...#....##.#..###.##.####..##..##....####.#...#.#....##..#.#######..#.#.#####..Z##...#####..####..##....#.#.###.##.#..#.#..#.....###...###.#####.....#..##.#......#...#.###.##.##...Z...#.#.#..#.###..#.#.#....##.#.#..####.##.#.####.#.#.#...#....##....#.##.####..###.#.#...##.#..#..##Z#.#.#..#.##..##.##.#...##.#....#...###..##..#.#######.#.###..##......##.#..###.########.#.##..#.#.##Z######.###....##..#..#...####....#.#.#..#...#..######.#.#.##..##....##....##.##.##...#..#.####.#.#..Z#####.###..#..###......##...##.####.#.#.#.###.......##..##.####..##.####.#..#..####..#.####.#####...Z##.#.#.###..##.#.##.#.#.#.##.#...##........###.#.##..####....###.#.####.####.#.......##.##.##...##..Z#.#..###...#..##.....##.#..#.#..##..######.#####...###.#.......###...#..##..#..#..##.#.#....#..#..#.Z#.#..####.###..#...#...#...#.###..#.#.#.#.#.#.#..#....#.##.##.##..###..####.#..##..##.###.###....##.Z#..#.##.#####........#..#.##.#..##.#...#....#..#.##..###..##..##.##..#..##.#.#...#.#.##.#.##....#.#.Z.......##..#.....#..#.#.....#.##...####.###..####..#.#.#.#..#.....#....##...#..#.##..###.#.#....#...Z#...###########.##.....##...###.#.##.##..####.##...#.####.#####.#####.####...###.##...##..#.#.###..#Z....#.#.###.####.###...#...#.#..###.#.#.##...#..#.#.#..#.####..#..###.######.#.####.###...###.#.##.#Z.....#..#..########...#.#.#.#.#.#.#.#..###.##..####...##.#.#.#...##..#####.##.#...#.####.#######.##.Z.......#...#.#..#..#...#..#..##.....#.##....##.##...##..##.##...##...#.#..#.##.#.###.#.####.#.#..##.Z.####...#...#.#.#....##..........##.##.###.##.#.#..#.#.#......########.#...#.####.##.###..##...####.Z#.#.#...##.###..##..#..#.....####.#.....##.##.#..#.#.###.#..#######...##..#.#..#.#..############.###Z.##..####.#..#.....###..#..#.#.....#.#.#...##.##.#....#..#..###.#...#....#.#...####..#.....###.####.Z..#...#.###.###....##.#..#.##..####.##.#.##.##.##...###.####..#.#.#.##.#.#.#..###..##.##.##.##.#..##Z#...............##.....######.#.#####.##.#....#.#..#.##...#.##....#........##.##...#.##.##.#..#.##.#Z#..##..#.#.#.##.#..#.#.##.##...#...#..#.#.##..#.#...###...##...###..#####.#.#..#..#.#..#.#.##...##.#Z.#######.#.....##...#.#.####.######.#..#......#....##.#.#..#..###.#...###...#....#.#..#.##.#...#.#..Z#.###......##.#.##..#.###.###..####..##....#..###......##..##..#####.####....#...###.....###.#..#...Z###...#....###.#..#.###.##...###.##.......##.##.#.#.#....####....###..##.###...#..##....#.#.##..##..Z.##.......##.######.#.#..#..##....#####.###.#.##.....####....#......####....#.##.#.##..#.##...##.#.#Z.#.###...#.#.#.##.###..###...##..#.##.##..##..#.....###.#..#.##.##.####........##.#####.#.#....#...#Z##...##..#.##.#######.###.#.##.#####....##.....##.#.....#.#.##.#....#.##.#....##.#..#.###..#..#.#...Z.#..#.#.#.#...#.##...###.##.#.#...###.##...#.#..###....###.#.###...##..###..#..##.##....###...###.##Z'
+M =: '#'&=;._2 i18
+pad  =: 0,.0,.~0,0,~]
+rule =: (3= +/@,)+. ((<1 1) { ])*. 4= +/@,
+life =: 3 3 rule;._3 pad
+o=:+/,life^:100 M
+cor =:1 (0 0;0 _1;_1 0;_1 _1)} ]
+oo=:+/,(cor@life)^:100 cor M
+echo 18;o;oo
+
 NB. 19
-NB. 23
-NB. 29
-NB. 31
-NB. 41
-NB. 43
-NB. 47
-NB. 53
-NB. 59
-NB. 61
-NB. 67
-NB. 71
-NB. 73
-NB. 79
-NB. 83
-NB. 89
-NB. 97
-NB. 101
-NB. 103
-NB. 107
-NB. 109
-NB. 113
-NB. )
+ia=:'Al => ThFZAl => ThRnFArZB => BCaZB => TiBZB => TiRnFArZCa => CaCaZCa => PBZCa => PRnFArZCa => SiRnFYFArZCa => SiRnMgArZCa => SiThZF => CaFZF => PMgZF => SiAlZH => CRnAlArZH => CRnFYFYFArZH => CRnFYMgArZH => CRnMgYFArZH => HCaZH => NRnFYFArZH => NRnMgArZH => NThZH => OBZH => ORnFArZMg => BFZMg => TiMgZN => CRnFArZN => HSiZO => CRnFYFArZO => CRnMgArZO => HPZO => NRnFArZO => OTiZP => CaPZP => PTiZP => SiRnFArZSi => CaSiZTh => ThCaZTi => BPZTi => TiTiZe => HFZe => NAlZe => OMgZ'
+ib=:'CRnCaSiRnBSiRnFArTiBPTiTiBFArPBCaSiThSiRnTiBPBPMgArCaSiRnTiMgArCaSiThCaSiRnFArRnSiRnFArTiTiBFArCaCaSiRnSiThCaCaSiRnMgArFYSiRnFYCaFArSiThCaSiThPBPTiMgArCaPRnSiAlArPBCaCaSiRnFYSiThCaRnFArArCaCaSiRnPBSiRnFArMgYCaCaCaCaSiThCaCaSiAlArCaCaSiRnPBSiAlArBCaCaCaCaSiThCaPBSiThPBPBCaSiRnFYFArSiThCaSiRnFArBCaCaSiRnFYFArSiThCaPBSiThCaSiRnPMgArRnFArPTiBCaPRnFArCaCaCaCaSiRnCaCaSiRnFYFArFArBCaSiThFArThSiThSiRnTiRnPMgArFArCaSiThCaPBCaSiRnBFArCaCaPRnCaCaPMgArSiRnFYFArCaSiThRnPBPMgAr'
+M =:0 3&{@;:;._2 ia
+L =: {."1 M
+R =: {:"1 M
+A =: (ib e. 26{.65}.a.) <;.1 ib
+o=:#~.{{<;(x{R)y}A}}/"1 ($ #: I.@,) L =/ A
+oo=:<:(#- [:+/ 1 1 2 0{~ ('Rn';'Ar';,'Y')i. ]) A NB. x=>xx +1, x=>xRnxAr +3, x=>xRnxYxAr +5, x=>xRnxYxYxAr +7
+echo 19;o;oo
 
-NB. pacs =: ". ;._2 input
+NB. 20
+i20=:'33100000'
+N=:".i20
+fn=:{{i=:750000 while. 1 do. if. N<:10*+/I. 0=(|~ i.@>:)i do. i return. end. end.}}
+NB. o=:fn''
+fn=:{{i=:750000 while. 1 do. if. N<:11*+/I.((([ <: 50 * ]) *. 0 = |~) i.@>:)i do. i return. end. end.}}
+NB. oo=:fn''
+echo 20;o;oo
 
-NB. comb=: 4 : 0
-NB.     k=. i.>:d=.y-x
-NB.     z=. (d$<i.0 0),<i.1 0
-NB.     for. i.x do. z=. k ,.&.> ,&.>/\. >:&.> z end.
-NB.     ; z
-NB. )
+NB. 21
+i21 =:_3[\ 8 4 0 10 5 0 25 6 0 40 7 0 74 8 0 13 0 1 31 0 2 53 0 3 75 0 4 102 0 5 25 1 0 50 2 0 100 3 0 20 0 1 40 0 2 80 0 3
+'W A R' =:((i.#i21) e. 0 5 10) <;.1 i21
+subsets=:{{ (#~ x e.~ +/"1) #: i. 2 ^ y }}
+pick   =:{{ (x subsets #y) +/ . * y }}
+L =:_3 ]\ , (1 pick W) +"1/ (0 1 pick A) +"1/ 0 1 2 pick R
+'c d a' =:|:L NB. cost, damage, armor
+w =: (>. 109 % 1 >. d - 2) <: >. 100 % 1 >. 8 - a
+o=:(<./ w # c)
+oo=:>./ (-. w) # c
+echo 21;o;oo
 
-NB. fn=:{{
-NB.     tar=:(+/ y)%x
-NB.     for_k. i. # y do.
-NB.         chunks=:(k comb #y){y
-NB.         ok=:I.tar=(+/"1)chunks
-NB.         if.#ok do.<./*/"1 ok{chunks return. end.
-NB.     end. 
-NB. }}
+NB. 22
+spells =:". ;._2]0 : 0
+0  _53  _4   0 0 0   53
+2  _73  _2   0 0 0   73
+0 _113   0   6 0 0  113
+0 _173   0   0 6 0  173
+0 _229   0   0 0 5  229
+)
+bdamage =: 9
+eff =: {{
+  on =. 0 < 3 4 5 {"1 y
+  y + 0 ,. (101*2{"1 on) ,. (_3*1{"1 on) ,. (-on) ,. 0
+}}
+fn =: {{
+    f =. y
+    best =. _
+    while. #f do.
+        f =. f -"1 x*1 0 0 0 0 0 0                      NB. x is hard mode
+        f =. (0 < 0 {"1 f) # f                          NB. player died
+        f =. eff f
+        best =. best <. <./ 6 {"1 (0 >: 2 {"1 f) # f    NB. poison kill
+        f =. (0 < 2 {"1 f) # f
+        f =. ,/ f +"1/ spells
+        ok =. (0 <: 1 {"1 f) *. *./"1 (6 6 5) >:"1 (3 4 5 {"1 f)
+        f =. ok # f
+        best =. best <. <./ 6 {"1 (0 >: 2 {"1 f) # f    NB. missile/drain kill
+        f =. (0 < 2 {"1 f) # f
+        NB. boss turn
+        armor =. 7 * 0 < 3 {"1 f                         NB. before timers tick
+        f =. eff f
+        best =. best <. <./ 6 {"1 (0 >: 2 {"1 f) # f    NB. poison kill
+        f =. (0 < 2 {"1 f) # f - (1 >. bdamage - armor) */ 1 0 0 0 0 0 0
+        f =. (0 < 0 {"1 f) # f                           NB. player died
+        f =. ~. (best > 6 {"1 f) # f                     NB. prune + dedupe
+    end.
+    best
+}}
+s0 =: 50 500 51 0 0 0 0
+o=:0 fn ,:s0
+oo=:1 fn ,:s0
+echo 22;o;oo
 
+NB. 23 
+i23=:'jio a, +22Zinc aZtpl aZtpl aZtpl aZinc aZtpl aZinc aZtpl aZinc aZinc aZtpl aZinc aZinc aZtpl aZinc aZinc aZtpl aZinc aZinc aZtpl aZjmp +19Ztpl aZtpl aZtpl aZtpl aZinc aZinc aZtpl aZinc aZtpl aZinc aZinc aZtpl aZinc aZinc aZtpl aZinc aZtpl aZtpl aZjio a, +8Zinc bZjie a, +4Ztpl aZinc aZjmp +2Zhlf aZjmp -7Z'
+ops =: ;: 'hlf tpl inc jmp jie jio'
+prog =:{{ (ops i.{.y),('ab'i.{.>1{y),0".>{:y }}@([:;:',+'-.~ '_'[`([:I.'-'=])} ]);._2 i23
+NB. opc, reg, off
+run =: {{
+  r  =. y , 0
+  pc =. 0
+  while. pc < # prog do.
+    'op reg off' =. pc { prog
+    vv =. reg { r
+    select. op
+      case. 0 do. r =. (<. -: vv) reg} r
+      case. 1 do. r =. (3 * vv)   reg} r
+      case. 2 do. r =. (>: vv)    reg} r
+    end.
+    jump =.(op=3)+. ((op=4)*. 0 = 2|vv)+. (op=5)*. vv=1
+    pc =.pc+ jump{ 1, off
+  end.
+  1 { r
+}}
+o=:run 0 0
+oo=:run 1 0
+echo 23;o;oo
 
-NB. 3 fn pacs
-NB. 4 fn pacs
+NB. 24
+i24=:'1Z3Z5Z11Z13Z17Z19Z23Z29Z31Z41Z43Z47Z53Z59Z61Z67Z71Z73Z79Z83Z89Z97Z101Z103Z107Z109Z113Z'
+pacs =:0&".;._2 i24
+comb=: 4 : 0
+    k=. i.>:d=.y-x
+    z=. (d$<i.0 0),<i.1 0
+    for. i.x do. z=. k ,.&.> ,&.>/\. >:&.> z end.
+    ; z
+)
+fn=:{{
+    tar=:(+/ y)%x
+    for_k. i. # y do.
+        chunks=:(k comb #y){y
+        ok=:I.tar=(+/"1)chunks
+        if.#ok do.<./*/"1 ok{chunks return. end.
+    end. 
+}}
+o   =:3 fn pacs
+oo  =:4 fn pacs
+echo 24;o;oo
 
-NB. NB. 25
-NB. coords =: 2}."1 /:~ {{(+/y),(1{y),y}}"1 (#: i.@*/) 7000 7000
-NB. n0 =: coords i. 2946 3028
-NB. c0 =: 20151125
-NB. (33554393|252533*])^:n0 c0
-
-NB. NB. 19
-NB. input =: 0 : 0
-NB. Al => ThF
-NB. Al => ThRnFAr
-NB. B => BCa
-NB. B => TiB
-NB. B => TiRnFAr
-NB. Ca => CaCa
-NB. Ca => PB
-NB. Ca => PRnFAr
-NB. Ca => SiRnFYFAr
-NB. Ca => SiRnMgAr
-NB. Ca => SiTh
-NB. F => CaF
-NB. F => PMg
-NB. F => SiAl
-NB. H => CRnAlAr
-NB. H => CRnFYFYFAr
-NB. H => CRnFYMgAr
-NB. H => CRnMgYFAr
-NB. H => HCa
-NB. H => NRnFYFAr
-NB. H => NRnMgAr
-NB. H => NTh
-NB. H => OB
-NB. H => ORnFAr
-NB. Mg => BF
-NB. Mg => TiMg
-NB. N => CRnFAr
-NB. N => HSi
-NB. O => CRnFYFAr
-NB. O => CRnMgAr
-NB. O => HP
-NB. O => NRnFAr
-NB. O => OTi
-NB. P => CaP
-NB. P => PTi
-NB. P => SiRnFAr
-NB. Si => CaSi
-NB. Th => ThCa
-NB. Ti => BP
-NB. Ti => TiTi
-NB. e => HF
-NB. e => NAl
-NB. e => OMg
-NB. )
-NB. mol =: 'CRnCaSiRnBSiRnFArTiBPTiTiBFArPBCaSiThSiRnTiBPBPMgArCaSiRnTiMgArCaSiThCaSiRnFArRnSiRnFArTiTiBFArCaCaSiRnSiThCaCaSiRnMgArFYSiRnFYCaFArSiThCaSiThPBPTiMgArCaPRnSiAlArPBCaCaSiRnFYSiThCaRnFArArCaCaSiRnPBSiRnFArMgYCaCaCaCaSiThCaCaSiAlArCaCaSiRnPBSiAlArBCaCaCaCaSiThCaPBSiThPBPBCaSiRnFYFArSiThCaSiRnFArBCaCaSiRnFYFArSiThCaPBSiThCaSiRnPMgArRnFArPTiBCaPRnFArCaCaCaCaSiRnCaCaSiRnFYFArFArBCaSiThFArThSiThSiRnTiRnPMgArFArCaSiThCaPBCaSiRnBFArCaCaPRnCaCaPMgArSiRnFYFArCaSiThRnPBPMgAr'
-NB. rep =: 0 3 {"1 ;: ;._2 input
-NB. fn=:{{
-NB.     a=:''
-NB.     for_i. i. # rep do.
-NB.         k=:>{.i{rep
-NB.         val=:>{:i{rep
-NB.         kl=:#k 
-NB.         for_j. I. k E. mol do.
-NB.             a=:a,<(j{.mol),val,((j+kl)}.mol)
-NB.         end.
-NB.     end.
-NB.     # ~. a
-NB. }}
-
-NB. i2 =: 0 : 0
-NB. A = > KF      
-NB. B = > BE      
-NB. B = > JB      
-NB. E = > EE      
-NB. E = > PB      
-NB. E = > LK      
-NB. F = > EF      
-NB. F = > PI      
-NB. F = > LA      
-NB. H = > HE      
-NB. H = > NK      
-NB. H = > OB      
-NB. I = > BF      
-NB. I = > JI      
-NB. N = > HL      
-NB. O = > HP      
-NB. O = > OJ      
-NB. P = > EP      
-NB. P = > PJ      
-NB. L = > EL      
-NB. K = > KE      
-NB. J = > BP      
-NB. J = > JJ      
-NB. e = > HF      
-NB. e = > NA      
-NB. e = > OI      
-NB. A = > KGFD    
-NB. B = > JGFD    
-NB. E = > PGFD    
-NB. E = > LGID    
-NB. H = > CGAD    
-NB. H = > NGID    
-NB. H = > OGFD    
-NB. N = > CGFD    
-NB. O = > CGID    
-NB. O = > NGFD    
-NB. P = > LGFD    
-NB. E = > LGFYFD  
-NB. H = > CGFYID  
-NB. H = > CGIYFD  
-NB. H = > NGFYFD  
-NB. O = > CGFYFD  
-NB. H = > CGFYFYFD
-NB. )
-NB. m2=:'CGELGBLGFDJBPJJBFDPBELKLGJBPBPIDELGJIDELKELGFDGLGFDJJBFDEELGLKEELGIDFYLGFYEFDLKELKPBPJIDEPGLADPBEELGFYLKEGFDDEELGPBLGFDIYEEEELKEELADEELGPBLADBEEEELKEPBLKPBPBELGFYFDLKELGFDBEELGFYFDLKEPBLKELGPIDGFDPJBEPGFDEEEELGEELGFYFDFDBELKFDKLKLGJGPIDFDELKEPBELGBFDEEPGEEPIDLGFYFDELKGPBPID'
-NB. NB. x=>xx adds 1, x=>xGxD adds 3, x=>xGxYxD adds 5, x=>xGxYxYxD adds 7
-NB. <:(+:+/m2 e.'Y')-~(+/m2 e.'GD')-~(#m2)
-
-NB. NB. 22
-NB. spells =: ". ;._2]0 : 0
-NB.         0  _53  _4   0 0 0   53
-NB.         2  _73  _2   0 0 0   73
-NB.         0 _113   0   6 0 0  113
-NB.         0 _173   0   0 6 0  173
-NB.         0 _229   0   0 0 5  229
-NB. )
-NB. bdamage =: 9
-NB. eff =: {{
-NB.   on =. 0 < 3 4 5 {"1 y
-NB.   y + 0 ,. (101*2{"1 on) ,. (_3*1{"1 on) ,. (-on) ,. 0
-NB. }}
-NB. fn =: {{
-NB.     f =. y
-NB.     best =. _
-NB.     while. #f do.
-NB.         f =. f -"1 x*1 0 0 0 0 0 0                      NB. x is hard mode
-NB.         f =. (0 < 0 {"1 f) # f                          NB. player died
-NB.         f =. eff f
-NB.         best =. best <. <./ 6 {"1 (0 >: 2 {"1 f) # f    NB. poison kill
-NB.         f =. (0 < 2 {"1 f) # f
-NB.         f =. ,/ f +"1/ spells
-NB.         ok =. (0 <: 1 {"1 f) *. *./"1 (6 6 5) >:"1 (3 4 5 {"1 f)
-NB.         f =. ok # f
-NB.         best =. best <. <./ 6 {"1 (0 >: 2 {"1 f) # f    NB. missile/drain kill
-NB.         f =. (0 < 2 {"1 f) # f
-NB.         NB. boss turn
-NB.         armor =. 7 * 0 < 3 {"1 f                         NB. before timers tick
-NB.         f =. eff f
-NB.         best =. best <. <./ 6 {"1 (0 >: 2 {"1 f) # f    NB. poison kill
-NB.         f =. (0 < 2 {"1 f) # f - (1 >. bdamage - armor) */ 1 0 0 0 0 0 0
-NB.         f =. (0 < 0 {"1 f) # f                           NB. player died
-NB.         f =. ~. (best > 6 {"1 f) # f                     NB. prune + dedupe
-NB.     end.
-NB.     best
-NB. }}
-NB. s0 =: 50 500 51 0 0 0 0
-NB. fn ,: s0
+NB. 25
+coords =: 2}."1 /:~ {{(+/y),(1{y),y}}"1 (#: i.@*/) 7000 7000
+n0 =: coords i. 2946 3028
+c0 =: 20151125
+NB. o=:(33554393|252533*])^:n0 c0
+echo 25;o;_
